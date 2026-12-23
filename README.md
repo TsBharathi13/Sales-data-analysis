@@ -35,10 +35,7 @@ End-to-end Data Analysis project on Sample Superstore dataset to identify sales 
 4. Run SQL queries from `superstore_analysis.sql`
 
 ### 👩‍💻 Author
-**T S Bharathi** | Aspiring Data Analyst | Bengaluru
+**Thirumalashetty Bharathi** | Aspiring Data Analyst | Bengaluru
 - Skills: Python, SQL, Power BI, Excel
-- LinkedIn: [Add your LinkedIn link here]
-- Internship: Data Analyst Intern @ Zephyr Technologies Pvt Ltd
-
----
-⭐ If you found this useful, please star the repo!
+- LinkedIn: https://www.linkedin.com/in/tbharathi 
+- Internship: Data Analyst Intern @ Zephyr Technologies Pvt Lt
